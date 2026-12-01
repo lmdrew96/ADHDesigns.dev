@@ -146,11 +146,11 @@
   {
     "name": "LibraLex",
     "slug": "chaosshelf",
-    "url": null,
+    "url": "https://libra.adhdesigns.dev",
     "tagline": "Track what you own, what you want, and what's due back at the library.",
     "description": "A personal book catalog for your shelf, your wishlist, and your library loans — the due-date tracking Goodreads and StoryGraph skip.\n\n* **Library Loans:** Due dates, overdue states, and one-tap renew or return.\n* **Scan to Add:** Scan a barcode or search, and covers and descriptions fill in.\n* **Recommendations:** Ask for a book in your own words, or open the picks friends send you.\n* **Friends:** Add friends by code to see each other's shelves (loan details stay private).\n* **16 MCP Tools:** Add books, renew loans, and send picks from Claude.",
     "status": "live",
-    "tech": ["Next.js", "TypeScript", "Convex", "Clerk", "Tailwind CSS", "MCP", "Vercel", "Gemini embeddings"],
+    "tech": ["Next.js", "TypeScript", "Convex", "Clerk", "Tailwind CSS", "MCP", "Cloudflare Workers", "Gemini embeddings"],
     "last_updated": "2026-10-28",
     "githubUrl": "https://github.com/lmdrew96/LibraLex"
   },
